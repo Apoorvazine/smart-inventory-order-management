@@ -1,0 +1,25 @@
+
+# Maven
+target/
+
+# STS / Eclipse
+.classpath
+.project
+.settings/
+.sts4-cache/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+application-local.properties
+
