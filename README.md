@@ -86,3 +86,18 @@ Swagger UI:
 ## Author
 
 Apoorva Zine
+
+
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Product Management
+![Products](screenshots/Products.png)
+
+### Order Management
+![Orders](screenshots/Orders.png)
+
+### Stock Alerts
+![Stock Alerts](screenshots/Stock%20Alerts.png)
